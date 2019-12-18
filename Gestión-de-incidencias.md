@@ -8,7 +8,7 @@ Las incidencias nos permiten recoger información muy útil ya sea sobre una pet
 * Pulsa sobre "Assignee" y selecciona el nombre del usuario que se hace cargo de la incidencia.
 * A continuación se crea un "Milestone" y se específica el titulo, descripción y fecha de entrega.
 
-# Etiquetas de una incidencia
+## Etiquetas de una incidencia
 
 * bug: La incidencia describe un fallo de programación en el software.
 * duplicate: Ya existe otra incidencia que describe los mismo que esta.
