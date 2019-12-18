@@ -2,11 +2,11 @@ Las incidencias nos permiten recoger información muy útil ya sea sobre una pet
 
 Para crear una incidencia:
 
-Pincha en la pestaña de "Issue", la que está entre "Code" y "Pull requests".
-A la derecha aparece un botón verde que dice "New Issue". Pincha sobre el para crear una nueva incidencia.
-Específica un título y haz una descripción de la incidencia.
-Pincha sobre el botón verde "Submit new issue" para crear la incidencia. A partir de entonces, la pestaña "Issue" indica con un número uno (1) que hay una incidencia pendiente de ser tratada, que aparece en estado "Open".
-Al pinchar sobre la incidencia, se pueden añadir más comentarios.
+* Pincha en la pestaña de "Issue", la que está entre "Code" y "Pull requests".
+* A la derecha aparece un botón verde que dice "New Issue". Pincha sobre el para crear una nueva incidencia.
+* Específica un título y haz una descripción de la incidencia.
+* Pincha sobre el botón verde "Submit new issue" para crear la incidencia. A partir de entonces, la pestaña "Issue" indica con un número uno (1) que hay una incidencia pendiente de ser tratada, que aparece en estado "Open".
+* Al pinchar sobre la incidencia, se pueden añadir más comentarios.
 Asignando una incidencia
 Es buena práctica asociar a un ingenier@ del equipo de desarrollo la incidencia que hemos abierto como tarea asignada de la que se hace responsable, para ello:
 
