@@ -1,0 +1,1 @@
+El entorno de desarrollo empleado en nuestro proyecto es Visual Studio Code.
