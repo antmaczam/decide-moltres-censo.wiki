@@ -1,13 +1,13 @@
 Las incidencias nos permiten recoger información muy útil ya sea sobre una petición de nueva funcionalidad, una petición para resolver un fallo de programación (bug), así como cualquier tarea relacionada con el desarrollo que requiera la atención del equipo de desarrollo.
 
-# Creación de una incidencia:
+## Creación de una incidencia:
 
 * Haz clic sobre el botón verde que dice "New Issue" para crear una nueva incidencia.
 * Específica un título y haz una descripción de la incidencia y guarda la incidencia.
 * Al pinchar sobre la incidencia, se pueden añadir más comentarios.
 * Pulsa sobre "Assignee" y selecciona el nombre del usuario que se hace cargo de la incidencia.
 * A continuación se crea un "Milestone" y se específica el titulo, descripción y fecha de entrega.
-
+.
 ## Etiquetas de una incidencia
 
 * bug: La incidencia describe un fallo de programación en el software.
