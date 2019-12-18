@@ -1,1 +1,1 @@
-En nuestro proyecto se ha llevado a cabo la integración con Travis.
+En nuestro proyecto se ha llevado a cabo la integración con Github, Travis y Heroku.
