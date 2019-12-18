@@ -17,5 +17,5 @@ Las incidencias nos permiten recoger información muy útil ya sea sobre una pet
 * help wanted: Esta incidencia describe una petición de ayuda.
 * invalid: Esta incidencia es incorrecta, refleja una petición que no tiene sentido.
 * question: Esta incidencia describe una pregunta a responder para el equipo de desarrollo.
-* wontfix: Esta incidencia no tiene solución posible. Se emplea cuando se describe como incidencia un comportamiento que parece ser defectuoso, pero que en realidad es una funcionalidad. También se puede emplear para una incidencia que describe un problema, para la que no existe solución posible. Hay que tener una buena razón para etiquetar una incidencia de esta manera.
+* wontfix: Esta incidencia no tiene solución posible. Se emplea cuando se describe como incidencia un comportamiento que parece ser defectuoso, pero que en realidad es una funcionalidad. También se puede emplear para una incidencia que describe un problema, para la que no existe solución posible. Hay que tener una buena razón para etiquetar una incidencia de esta manera.`</br>`
 Github permite seleccionar múltiples categorías simultáneamente.
